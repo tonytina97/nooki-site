@@ -7,6 +7,10 @@
     "windows-x86_64": {
       "url": "https://dl.nooki.ink/download/Nooki-Setup.exe",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbmkvMG1ST1A0RmlXck51WVV6VnR2ZWMrU09xQXFKUEFBdUc1OVR1Ry9ONDZKTUxXMTJ1eWRXbjV0bVVCTHgzaFQ1Q3laN3h4b0hnaGo2SFA1bW4rVGF6QVlCdklsQmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTU4MDQwCWZpbGU6Tm9va2lfMS41LjBfeDY0LXNldHVwLmV4ZQpLZnZlUjZxU3A0S0gyTEdrMUtHSlgxM0xiZGwzR25UcGk5SUxuR2hBdkpqaGRIZGVvcVI5MjY0MGxwckJmYUZsbVViYkF6aE9iOEdaYkY4VktORENCUT09Cg=="
+    },
+    "darwin-aarch64": {
+      "url": "https://dl.nooki.ink/download/Nooki-mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbmkvMG1ST1A0RnExZE0rMU5YajhXbjNhNTI0anRVOXl1anE2OFUvUEdFV2NXSU5qOTlURlVSU2gxVWh3NVAvQlpBMlZ1SjVZa3A3dFc3MXV1S05ZMU9JTWg3YUpIa3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTMwMjEwCWZpbGU6Tm9va2kuYXBwLnRhci5negpXRitrWE9ra1VVa0Q1VDRkR1plUXdydWZtS2N6eWE3emRLMWJpTmN1ajVvbi9NMFJaVDNQVDNvY2prbDBhaE1hQ3NNWUhlRzdubVFNb1RBNEUrSitEQT09Cg=="
     }
   }
 }
