@@ -1,16 +1,16 @@
 {
-  "version": "1.5.0",
+  "version": "1.6.0",
   "url": "https://dl.nooki.ink/download/Nooki-Setup.exe",
-  "notes": "보관함에 폴더가 생겼습니다(Pro). 일정 알림은 확인을 누를 때까지 화면에 남고, 달력에 ‘3시부터 5시까지’처럼 적으면 끝 시각까지 들어갑니다. 링크는 단추 하나로 넣고, 트레이 메뉴에서 라이선스 키를 바로 넣을 수 있어요.",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbmkvMG1ST1A0RmlXck51WVV6VnR2ZWMrU09xQXFKUEFBdUc1OVR1Ry9ONDZKTUxXMTJ1eWRXbjV0bVVCTHgzaFQ1Q3laN3h4b0hnaGo2SFA1bW4rVGF6QVlCdklsQmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTU4MDQwCWZpbGU6Tm9va2lfMS41LjBfeDY0LXNldHVwLmV4ZQpLZnZlUjZxU3A0S0gyTEdrMUtHSlgxM0xiZGwzR25UcGk5SUxuR2hBdkpqaGRIZGVvcVI5MjY0MGxwckJmYUZsbVViYkF6aE9iOEdaYkY4VktORENCUT09Cg==",
+  "notes": "탭을 카테고리로 묶어 접고 펼 수 있어요(Pro). 메모 탭, 보관함, 달력이 같은 카테고리를 쓰고, 메모 안에서 마우스 우클릭하면 누키 메뉴가 떠요. 바탕화면 위젯은 뒤를 흐리게 비칠 수 있어요(Pro).",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbmkvMG1ST1A0RmluZDNlYURIRlN0Z0VsOXNiT0w0bzNRYjNWUUlEVXpiUHhkTjRManpqdDVjbWl0OWVIKzhUNC9zWGRNbk5lSDlaVVZOQm9DK0UrTzE4SHFxYS92b1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODEzMzAzCWZpbGU6Tm9va2lfMS42LjBfeDY0LXNldHVwLmV4ZQp2ZmIrUjJwbW1laFZFTUw4MlBtcnpuWHoxakIwSE42L3NsNlRudDZndTlpczJES3ZEbnh6QTFDdjh2UUVxSFk1UGVYeWIzTWRlS3hORko2cVdWNWNBUT09Cg==",
   "platforms": {
     "windows-x86_64": {
       "url": "https://dl.nooki.ink/download/Nooki-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbmkvMG1ST1A0RmlXck51WVV6VnR2ZWMrU09xQXFKUEFBdUc1OVR1Ry9ONDZKTUxXMTJ1eWRXbjV0bVVCTHgzaFQ1Q3laN3h4b0hnaGo2SFA1bW4rVGF6QVlCdklsQmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTU4MDQwCWZpbGU6Tm9va2lfMS41LjBfeDY0LXNldHVwLmV4ZQpLZnZlUjZxU3A0S0gyTEdrMUtHSlgxM0xiZGwzR25UcGk5SUxuR2hBdkpqaGRIZGVvcVI5MjY0MGxwckJmYUZsbVViYkF6aE9iOEdaYkY4VktORENCUT09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbmkvMG1ST1A0RmluZDNlYURIRlN0Z0VsOXNiT0w0bzNRYjNWUUlEVXpiUHhkTjRManpqdDVjbWl0OWVIKzhUNC9zWGRNbk5lSDlaVVZOQm9DK0UrTzE4SHFxYS92b1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODEzMzAzCWZpbGU6Tm9va2lfMS42LjBfeDY0LXNldHVwLmV4ZQp2ZmIrUjJwbW1laFZFTUw4MlBtcnpuWHoxakIwSE42L3NsNlRudDZndTlpczJES3ZEbnh6QTFDdjh2UUVxSFk1UGVYeWIzTWRlS3hORko2cVdWNWNBUT09Cg=="
     },
     "darwin-aarch64": {
       "url": "https://dl.nooki.ink/download/Nooki-mac.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbmkvMG1ST1A0RnExZE0rMU5YajhXbjNhNTI0anRVOXl1anE2OFUvUEdFV2NXSU5qOTlURlVSU2gxVWh3NVAvQlpBMlZ1SjVZa3A3dFc3MXV1S05ZMU9JTWg3YUpIa3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTMwMjEwCWZpbGU6Tm9va2kuYXBwLnRhci5negpXRitrWE9ra1VVa0Q1VDRkR1plUXdydWZtS2N6eWE3emRLMWJpTmN1ajVvbi9NMFJaVDNQVDNvY2prbDBhaE1hQ3NNWUhlRzdubVFNb1RBNEUrSitEQT09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbmkvMG1ST1A0Rm5uTnpsbm1lUlVUNEJsakMrOUVya0RybHZSdmRnelR0R0FzZ3kva3YxcU9lckJoTnAycWs5VWlyQUIyS3Y1WEpIa2t5amwwUlJ4UjZzMnJsUjBFc1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk4MDQ1CWZpbGU6Tm9va2kuYXBwLnRhci5negp1SXJqMFU1ZkZCMVgyMzRSSDlsVHZaeFFoaHhPTGFlWVJHZGF6SC9Ra0lQZzBhTDFUT2xmUVAyYmI0ODZtTSt0azdWQ3BnSkhzMzgrTml3NjhnR1JCZz09Cg=="
     }
   }
 }
