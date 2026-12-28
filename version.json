@@ -1,16 +1,12 @@
 {
-  "version": "1.6.0",
+  "version": "1.7.0",
   "url": "https://dl.nooki.ink/download/Nooki-Setup.exe",
-  "notes": "탭을 카테고리로 묶어 접고 펼 수 있어요(Pro). 메모 탭, 보관함, 달력이 같은 카테고리를 쓰고, 메모 안에서 마우스 우클릭하면 누키 메뉴가 떠요. 바탕화면 위젯은 뒤를 흐리게 비칠 수 있어요(Pro).",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbmkvMG1ST1A0RmluZDNlYURIRlN0Z0VsOXNiT0w0bzNRYjNWUUlEVXpiUHhkTjRManpqdDVjbWl0OWVIKzhUNC9zWGRNbk5lSDlaVVZOQm9DK0UrTzE4SHFxYS92b1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODEzMzAzCWZpbGU6Tm9va2lfMS42LjBfeDY0LXNldHVwLmV4ZQp2ZmIrUjJwbW1laFZFTUw4MlBtcnpuWHoxakIwSE42L3NsNlRudDZndTlpczJES3ZEbnh6QTFDdjh2UUVxSFk1UGVYeWIzTWRlS3hORko2cVdWNWNBUT09Cg==",
+  "notes": "떠오른 것을 한 줄씩 적어 두는 쌓인 메모 탭이 생겼어요. 화면을 가리던 알림을 없애고, 알려 드릴 일은 탭 띠의 ! 에 모았어요. 메모와 일정이 드물게 사라지던 경우를 여럿 고쳤어요.",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbmkvMG1ST1A0RnU5U3NCNVJvVXVyTEJUczJjeTJRSlB4U0hWUVp3L2hFVGJVbmVocDNBalFsNHArUWtjV0swUmZaUjRqcUloZ214alhONEF1dFdIWG5Bb0dvdHNYUndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzU5MTUyCWZpbGU6Tm9va2lfMS43LjBfeDY0LXNldHVwLmV4ZQpUcVRNVVRnSmZLZ3ZnZ1RKRTJleGpXWERVeWxxRVdOaG80ZklDQVYyVGNDY2JUc3BrZGhJejlnNEx2bE1XRXFickdZMWRSa1RNaHk0c3d4ZytBM2RDUT09Cg==",
   "platforms": {
     "windows-x86_64": {
       "url": "https://dl.nooki.ink/download/Nooki-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbmkvMG1ST1A0RmluZDNlYURIRlN0Z0VsOXNiT0w0bzNRYjNWUUlEVXpiUHhkTjRManpqdDVjbWl0OWVIKzhUNC9zWGRNbk5lSDlaVVZOQm9DK0UrTzE4SHFxYS92b1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODEzMzAzCWZpbGU6Tm9va2lfMS42LjBfeDY0LXNldHVwLmV4ZQp2ZmIrUjJwbW1laFZFTUw4MlBtcnpuWHoxakIwSE42L3NsNlRudDZndTlpczJES3ZEbnh6QTFDdjh2UUVxSFk1UGVYeWIzTWRlS3hORko2cVdWNWNBUT09Cg=="
-    },
-    "darwin-aarch64": {
-      "url": "https://dl.nooki.ink/download/Nooki-mac.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbmkvMG1ST1A0Rm5uTnpsbm1lUlVUNEJsakMrOUVya0RybHZSdmRnelR0R0FzZ3kva3YxcU9lckJoTnAycWs5VWlyQUIyS3Y1WEpIa2t5amwwUlJ4UjZzMnJsUjBFc1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk4MDQ1CWZpbGU6Tm9va2kuYXBwLnRhci5negp1SXJqMFU1ZkZCMVgyMzRSSDlsVHZaeFFoaHhPTGFlWVJHZGF6SC9Ra0lQZzBhTDFUT2xmUVAyYmI0ODZtTSt0azdWQ3BnSkhzMzgrTml3NjhnR1JCZz09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbmkvMG1ST1A0RnU5U3NCNVJvVXVyTEJUczJjeTJRSlB4U0hWUVp3L2hFVGJVbmVocDNBalFsNHArUWtjV0swUmZaUjRqcUloZ214alhONEF1dFdIWG5Bb0dvdHNYUndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzU5MTUyCWZpbGU6Tm9va2lfMS43LjBfeDY0LXNldHVwLmV4ZQpUcVRNVVRnSmZLZ3ZnZ1RKRTJleGpXWERVeWxxRVdOaG80ZklDQVYyVGNDY2JUc3BrZGhJejlnNEx2bE1XRXFickdZMWRSa1RNaHk0c3d4ZytBM2RDUT09Cg=="
     }
   }
 }
